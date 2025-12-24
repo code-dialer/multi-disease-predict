@@ -1,0 +1,15 @@
+# ai_healthcare_portal/requirements.txt
+# Core Web Framework
+Flask==2.3.3
+gunicorn==21.2.0  # For production deployment
+
+# Database
+#sqlite3 # Built into Python, but listing for clarity
+
+# Authentication/Security
+bcrypt==4.1.2
+
+# Machine Learning & Data Handling
+scikit-learn==0.24.2
+numpy==1.19.5
+pandas==1.2.4
